@@ -1,5 +1,6 @@
 # FireTV-Stick-Debloat
 
+> **Update:** Die Amazon-Startseite ist jetzt dauerhaft durch einen eigenen Launcher ersetzt, dazu werbefreies YouTube. → [Zum Update](UPDATE-Launcher-TizenTube.md)
 Debloating und Anpassung meines Fire TV Sticks über ADB und Pi-hole.
 
 ## Hintergrund und Umsetzung
